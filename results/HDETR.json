@@ -1,0 +1,11 @@
+{
+ "model": "HDETR",
+ "mAP50": 0.9455,
+ "pass": true,
+ "threshold": 0.6,
+ "config": "projects/h_deformable_detr/configs/h_deformable_detr_r50_two_stage_12ep.py",
+ "init": "h_deformable_detr_r50_two_stage_12ep_modified_train_net.pth",
+ "epochs": 30,
+ "seed": 0,
+ "commit": "e244e6c3da3e84566728c52c21fb061d23ce0e2f"
+}
