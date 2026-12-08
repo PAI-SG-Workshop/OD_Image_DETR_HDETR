@@ -41,7 +41,7 @@ split is not used for model selection. Convergence threshold for this series: mA
 
 | mAP50 (default run) | Seeds at 30 epochs | Status |
 | --- | --- | --- |
-| **0.9455** | 0.946 - 0.949 (n=2) | converged |
+| **0.9455** | 0.946 - 0.949 (n=3) | converged |
 
 All runs (sizes, seeds, 60-epoch runs):
 
@@ -49,6 +49,8 @@ All runs (sizes, seeds, 60-epoch runs):
 | --- | --- | --- | --- | --- | --- |
 | `HDETR` | default | `h_deformable_detr_r50_two_stage_12ep_modified_train_net.pth` | 30 | 0 | 0.946 |
 | `HDETR__s1` | default | `h_deformable_detr_r50_two_stage_12ep_modified_train_net.pth` | 30 | 1 | 0.949 |
+| `HDETR__s2` | default | `h_deformable_detr_r50_two_stage_12ep_modified_train_net.pth` | 30 | 2 | 0.946 |
+| `HDETR__ep60` | default | `h_deformable_detr_r50_two_stage_12ep_modified_train_net.pth` | 60 | 0 | 0.942 |
 
 Per-run records: `results/*.json` (config, init checkpoint, epochs, seed, upstream commit).
 
